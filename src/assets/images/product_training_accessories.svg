@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F1F3F6"/>
+  <defs>
+    <linearGradient id="flaskGrad" x1="230" y1="65" x2="310" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#333844"/>
+      <stop offset="60%" stop-color="#171920"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="75" y1="115" x2="210" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272A33"/>
+      <stop offset="100%" stop-color="#101216"/>
+    </linearGradient>
+    <linearGradient id="sockGrad" x1="150" y1="160" x2="230" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="272" rx="130" ry="12" fill="#CBD5E1" opacity="0.6"/>
+  <!-- Insulated Matte Black Water Bottle -->
+  <rect x="252" y="62" width="36" height="22" rx="6" fill="#CBD5E1" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M262 62 C262 50 278 50 278 62" stroke="#1E2028" stroke-width="4" fill="none"/>
+  <rect x="236" y="84" width="68" height="176" rx="18" fill="url(#flaskGrad)" stroke="#3F4554" stroke-width="1.5"/>
+  <rect x="236" y="114" width="68" height="6" fill="#CBD5E1" opacity="0.65"/>
+  <!-- Athletic Cap -->
+  <path d="M78 168 C78 118 192 118 192 168 L192 178 L78 178 Z" fill="url(#capGrad)" stroke="#3F4554" stroke-width="1.5"/>
+  <path d="M72 176 C105 186 175 190 222 176 C210 166 184 166 155 168 L78 168 Z" fill="#181A20" stroke="#475569" stroke-width="1.2"/>
+  <circle cx="135" cy="146" r="6" fill="#0B0C10" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Ribbed Crew Socks -->
+  <path d="M168 188 L206 188 L206 238 L228 248 C234 252 234 264 222 264 L172 264 C166 264 164 258 164 250 Z" fill="url(#sockGrad)" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M168 202 L206 202" stroke="#181A20" stroke-width="4"/>
+  <path d="M168 212 L206 212" stroke="#181A20" stroke-width="2.5"/>
+</svg>

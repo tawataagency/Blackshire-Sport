@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F1F3F6"/>
+  <defs>
+    <linearGradient id="teeGrad" x1="80" y1="40" x2="320" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#373C47"/>
+      <stop offset="50%" stop-color="#23262E"/>
+      <stop offset="100%" stop-color="#14161B"/>
+    </linearGradient>
+    <linearGradient id="silverMark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="282" rx="115" ry="12" fill="#CBD5E1" opacity="0.55"/>
+  <!-- Boxy Oversize Training Tee -->
+  <path d="M162 48 C172 64 228 64 238 48 L272 56 L328 106 L296 144 L268 122 L268 264 C268 269 264 272 259 272 L141 272 C136 272 132 269 132 264 L132 122 L104 144 L72 106 L128 56 Z" fill="url(#teeGrad)" stroke="#475569" stroke-width="1.5"/>
+  <!-- Ribbed Collar -->
+  <path d="M158 50 C172 72 228 72 242 50" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  <path d="M162 48 C174 67 226 67 238 48" stroke="#111318" stroke-width="2" fill="#181A20"/>
+  <!-- Drop Shoulder Seams -->
+  <path d="M128 56 L132 122" stroke="#525B6C" stroke-width="1.5"/>
+  <path d="M272 56 L268 122" stroke="#525B6C" stroke-width="1.5"/>
+  <!-- Bottom Hem Stitch -->
+  <path d="M132 256 L268 256" stroke="#525B6C" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Sleeve Cuffs -->
+  <path d="M79 112 L110 137" stroke="#525B6C" stroke-width="1.2"/>
+  <path d="M321 112 L290 137" stroke="#525B6C" stroke-width="1.2"/>
+  <!-- Subtle Chrome Chest Badge -->
+  <path d="M236 105 C242 105 245 109 242 113 C239 116 232 116 235 121 C237 124 243 123 245 120" stroke="url(#silverMark)" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

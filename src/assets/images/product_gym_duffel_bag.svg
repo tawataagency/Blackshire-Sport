@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F1F3F6"/>
+  <defs>
+    <linearGradient id="bagBody" x1="65" y1="85" x2="335" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#272A33"/>
+      <stop offset="55%" stop-color="#16181F"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="metalSilver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="268" rx="135" ry="13" fill="#CBD5E1" opacity="0.6"/>
+  <!-- Carry Handles -->
+  <path d="M148 115 C148 56 252 56 252 115" stroke="#1E2028" stroke-width="11" stroke-linecap="round"/>
+  <path d="M148 115 C148 56 252 56 252 115" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <!-- Main Duffel Body -->
+  <rect x="64" y="110" width="272" height="142" rx="34" fill="url(#bagBody)" stroke="#3A404D" stroke-width="1.5"/>
+  <!-- Side Pockets -->
+  <path d="M98 112 L98 250" stroke="#3A404D" stroke-width="1.5"/>
+  <path d="M302 112 L302 250" stroke="#3A404D" stroke-width="1.5"/>
+  <!-- Front Zippered Pocket -->
+  <rect x="122" y="148" width="156" height="82" rx="14" fill="#1D2028" stroke="#3F4554" stroke-width="1.2"/>
+  <path d="M132 166 L268 166" stroke="url(#metalSilver)" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="242" y="162" width="12" height="8" rx="2" fill="url(#metalSilver)"/>
+  <!-- Silver Hardware D-Rings -->
+  <rect x="54" y="164" width="12" height="24" rx="4" stroke="url(#metalSilver)" stroke-width="3" fill="none"/>
+  <rect x="334" y="164" width="12" height="24" rx="4" stroke="url(#metalSilver)" stroke-width="3" fill="none"/>
+  <!-- Circular Logo Emblem on Front -->
+  <circle cx="200" cy="202" r="14" fill="#0B0C10" stroke="url(#metalSilver)" stroke-width="2"/>
+  <path d="M196 196 C202 194 206 197 201 201 C196 204 203 206 202 210 C198 211 195 209 195 207" stroke="url(#metalSilver)" stroke-width="2" stroke-linecap="round"/>
+</svg>

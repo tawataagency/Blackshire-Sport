@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F1F3F6"/>
+  <defs>
+    <linearGradient id="braGrad" x1="100" y1="50" x2="300" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#282B34"/>
+      <stop offset="60%" stop-color="#15171D"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+    <linearGradient id="bandChrome" x1="115" y1="215" x2="285" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="268" rx="95" ry="11" fill="#CBD5E1" opacity="0.55"/>
+  <!-- Straps -->
+  <path d="M138 62 L156 62 L162 128 L122 128 Z" fill="#1A1D24" stroke="#3B4150" stroke-width="1.2"/>
+  <path d="M244 62 L262 62 L278 128 L238 128 Z" fill="#1A1D24" stroke="#3B4150" stroke-width="1.2"/>
+  <!-- Crossed Back Detail Hint -->
+  <path d="M156 62 L244 106" stroke="#475569" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+  <path d="M244 62 L156 106" stroke="#475569" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+  <!-- Sculpted Bust Contour -->
+  <path d="M122 126 C122 126 142 142 162 126 C178 148 222 148 238 126 C258 142 278 126 278 126 L284 205 L116 205 Z" fill="url(#braGrad)" stroke="#373D4A" stroke-width="1.5"/>
+  <!-- Contoured Seam Lines -->
+  <path d="M135 196 C152 165 182 165 198 196" stroke="#475569" stroke-width="1.4" opacity="0.8"/>
+  <path d="M202 196 C218 165 248 165 265 196" stroke="#475569" stroke-width="1.4" opacity="0.8"/>
+  <!-- Wide Ribbed Support Band -->
+  <rect x="116" y="205" width="168" height="32" rx="4" fill="#1D2028" stroke="#3F4554" stroke-width="1.5"/>
+  <path d="M118 212 L282 212" stroke="url(#bandChrome)" stroke-width="1.5" opacity="0.7"/>
+  <path d="M118 230 L282 230" stroke="url(#bandChrome)" stroke-width="1" opacity="0.45"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "بلک‌شایر اسپرت",
+  "description": "پیش‌نمایش فروشگاه اینترنتی بلک‌شایر اسپرت— فروش آنلاین انواع پوشاک و ست‌های ورزشی زنانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
